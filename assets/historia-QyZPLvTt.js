@@ -1,4 +1,4 @@
-import{E as e,O as t,S as n,a as r,c as i,d as a,i as o,l as s,m as c,o as l,r as u,s as d,u as f,v as p}from"./index-BGhqAxzQ.js";import{t as m}from"./starfield-BjAbMBnd.js";var h=(e,t,n,r=``)=>{let i=``;for(let r=0;r<10;r++){let a=r%2==0?n:n*.45,o=r/10*Math.PI*2-Math.PI/2;i+=`${r?`L`:`M`}${(e+Math.cos(o)*a).toFixed(1)} ${(t+Math.sin(o)*a).toFixed(1)}`}return`<path class="${r}" d="${i}Z"/>`},g=(e,t,n,r=``)=>`
+import{E as e,O as t,S as n,a as r,c as i,d as a,i as o,l as s,m as c,o as l,r as u,s as d,u as f,v as p}from"./index-WFFipsCK.js";import{t as m}from"./starfield-ct_dRhYJ.js";var h=(e,t,n,r=``)=>{let i=``;for(let r=0;r<10;r++){let a=r%2==0?n:n*.45,o=r/10*Math.PI*2-Math.PI/2;i+=`${r?`L`:`M`}${(e+Math.cos(o)*a).toFixed(1)} ${(t+Math.sin(o)*a).toFixed(1)}`}return`<path class="${r}" d="${i}Z"/>`},g=(e,t,n,r=``)=>`
   <g class="vg-avatar ${r}" transform="translate(${e} ${t})">
     <rect x="-7" y="10" width="5" height="10" rx="1.5" fill="#121016"/><rect x="2" y="10" width="5" height="10" rx="1.5" fill="#121016"/>
     <rect x="-9" y="-4" width="18" height="15" rx="3" fill="${n===`a`?`#7a1131`:`#b3122e`}"/>
